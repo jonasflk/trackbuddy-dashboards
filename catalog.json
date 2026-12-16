@@ -1,3 +1,2095 @@
 {
- "dashboards": []
+ "dashboards": [
+  {
+   "id": "6AA8B3A8-F4F3-411A-BF6C-4951D4256049",
+   "name": "Daily",
+   "preset": {
+    "createdAt": 818986149.648293,
+    "id": "6AA8B3A8-F4F3-411A-BF6C-4951D4256049",
+    "layout": {
+     "cells": [
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 0,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 1,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "72360D5D-9EE2-44B4-97D8-1A40B038D817",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 0,
+       "rowSpan": 1,
+       "sensorKey": "__ddSpeedLimit",
+       "showLabel": false,
+       "speedLimitStyle": "signEU",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "dynamic": {
+         "_0": {
+          "affectsText": false,
+          "colorAtMax": {
+           "custom": {
+            "blue": 0.1,
+            "green": 0.07,
+            "red": 0.74
+           }
+          },
+          "colorAtMin": {
+           "black": {}
+          },
+          "criticalDirection": "above",
+          "criticalThreshold": 160,
+          "hardStep": false,
+          "maxValue": 160,
+          "minValue": 90,
+          "stopDirection": "above",
+          "stops": [
+           {
+            "color": {
+             "black": {}
+            },
+            "id": "34C271CD-AAD4-457C-ABB6-AD45AD3D9085",
+            "value": 90
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.02,
+              "green": 0.46,
+              "red": 0.86
+             }
+            },
+            "id": "A75DE2B9-3A09-4F7E-AA42-CB0DFE0C41A0",
+            "value": 135
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.1,
+              "green": 0.07,
+              "red": 0.74
+             }
+            },
+            "id": "AB5BA181-BFE1-40BD-A0D0-1E92FC07FDEC",
+            "value": 160
+           }
+          ]
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 1,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "customLabel": "DU Rear",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "27DE5CEF-BAA2-45E4-B9F3-426B6CB127D6",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "priority": {
+        "background": {
+         "custom": {
+          "blue": 0.1,
+          "green": 0.08,
+          "red": 0.8
+         }
+        },
+        "direction": "above",
+        "sensorKey": "DAS_blindSpotRearLeft",
+        "threshold": 1,
+        "valueColor": {
+         "custom": {
+          "blue": 1,
+          "green": 1,
+          "red": 1
+         }
+        }
+       },
+       "row": 0,
+       "rowSpan": 1,
+       "sensorKey": "__ddTurnLeft",
+       "showLabel": false,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "validMax": 214,
+       "validMin": -20,
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 2,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "customLabel": "Ansaugung",
+       "decimalPlaces": 1,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "B93B93A6-1402-493C-9357-A7C75B2F509C",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 0,
+       "rowSpan": 1,
+       "sensorKey": "VCFRONT_tempAmbient",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 3,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 1,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "5C558559-F80E-4095-A3E3-6DCFCA98392B",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "priority": {
+        "background": {
+         "custom": {
+          "blue": 0.1,
+          "green": 0.08,
+          "red": 0.8
+         }
+        },
+        "direction": "above",
+        "sensorKey": "DAS_blindSpotRearRight",
+        "threshold": 1,
+        "valueColor": {
+         "custom": {
+          "blue": 1,
+          "green": 1,
+          "red": 1
+         }
+        }
+       },
+       "row": 0,
+       "rowSpan": 1,
+       "sensorKey": "__ddTurnRight",
+       "showLabel": false,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": true,
+       "batteryTextColor": {
+        "custom": {
+         "blue": 1,
+         "green": 1,
+         "red": 1
+        }
+       },
+       "column": 4,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "5B0874E7-4696-46DC-8E20-6151DC473331",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 0,
+       "rowSpan": 1,
+       "sensorKey": "SOCUI292",
+       "showLabel": false,
+       "speedLimitStyle": "number",
+       "symbolScale": 1.1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "dynamic": {
+         "_0": {
+          "affectsText": false,
+          "colorAtMax": {
+           "custom": {
+            "blue": 0.3,
+            "green": 0.7,
+            "red": 0.2
+           }
+          },
+          "colorAtMin": {
+           "custom": {
+            "blue": 0.9,
+            "green": 0.5,
+            "red": 0.2
+           }
+          },
+          "hardStep": true,
+          "maxValue": 1,
+          "minValue": 0,
+          "stopDirection": "above",
+          "stops": [
+           {
+            "color": {
+             "custom": {
+              "blue": 0.18,
+              "green": 0.18,
+              "red": 0.9
+             }
+            },
+            "id": "96DB1E20-5EB5-4622-AA95-D184D69E929B",
+            "value": 10
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.1,
+              "green": 0.78,
+              "red": 1
+             }
+            },
+            "id": "6938DC4A-F591-4827-A975-4512D20135FD",
+            "value": 20
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.36,
+              "green": 0.8,
+              "red": 0.2
+             }
+            },
+            "id": "FA132A97-3E81-41A8-B0E2-A9C1B5EABF7A",
+            "value": 40
+           }
+          ]
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 0,
+       "columnSpan": 2,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 1,
+       "extraPages": [
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "806DC2A7-4F63-4815-B535-DE2BCF038391",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddTires",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleSlots": [
+          {
+           "decimals": 0,
+           "label": "DU Front",
+           "position": "frontLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "TempStator376"
+          },
+          {
+           "decimals": 0,
+           "label": "DU Rear",
+           "position": "rearLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "RearTempStator315"
+          },
+          {
+           "decimals": 0,
+           "label": "Öltemperatur",
+           "position": "frontRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "FrontOilPumpFluidTemp396"
+          },
+          {
+           "decimals": 0,
+           "label": "Öltemperatur",
+           "position": "rearRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "DIR_oilPumpFluidT"
+          }
+         ],
+         "vehicleTints": {
+          "motors": {
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "897F76F6-2B0F-4A79-9640-11497A54355F",
+                "value": 20
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "4FAE560B-5310-4073-A6F9-059C91AAFA99",
+                "value": 60
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "9E158D3B-F28D-49D4-B3AD-3D4508C9B40C",
+                "value": 110
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "DDD12922-9A33-4D13-AFF7-D77C3B1E9B88",
+                "value": 150
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "A3C3DC7D-5909-4810-98DA-AA475B8DCF99",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddCarSlip",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleTints": {
+          "tires": {
+           "source": "@slip",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "893F8841-E612-4FF5-87D2-991BE3B59B0A",
+                "value": -15
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "A9A9CE8F-CD17-4FA0-9DB9-4829F9BB7321",
+                "value": -8
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "55153C7D-3575-43F8-ACCC-225A7F6F002F",
+                "value": -3
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "E78DDDAD-E452-4366-AB85-EC80CE12A0F3",
+                "value": 3
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "BF6D9B4E-3E3B-4AAC-8882-F455BB98DFE8",
+                "value": 8
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "C562811C-23A0-443F-8A87-4432E5DD3C17",
+                "value": 15
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "AC4C572C-0AD4-4DB8-A277-989AE741F33F",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddCarMotors",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleSlots": [
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "frontLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "__ddPowerFront"
+          },
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "rearLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "__ddPowerRear"
+          },
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "frontRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "__ddTorqueFront"
+          },
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "rearRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "__ddTorqueRear"
+          }
+         ],
+         "vehicleTints": {
+          "motors": {
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "69A69861-FE60-4B73-A8DD-5C1CADCB0D56",
+                "value": 20
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "EDC63E04-1596-4B31-A133-B3BC620EF97D",
+                "value": 60
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "D66DA981-ADAD-4952-B0B5-2F7D9188936F",
+                "value": 110
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "A080195F-68A5-4FC6-A675-54F0287DBB72",
+                "value": 150
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "BF79F383-C078-4DB6-A64D-AE8537F6E8CF",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddCarCharge",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleSlots": [
+          {
+           "decimals": 0,
+           "label": "Kühlmittel",
+           "position": "rearLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "VCFRONT_tempCoolantBatInlet"
+          },
+          {
+           "decimals": 0,
+           "label": "Max. Power",
+           "position": "frontRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "BMS_maxDischargePower"
+          },
+          {
+           "decimals": 0,
+           "label": "Max. Charge",
+           "position": "rearRight",
+           "secondaryDecimals": 0,
+           "sensorKey": "__ddMaxChargePower"
+          },
+          {
+           "decimals": 0,
+           "label": "Akkupack",
+           "position": "frontLeft",
+           "secondaryDecimals": 0,
+           "sensorKey": "BatteryTempAvg"
+          }
+         ],
+         "vehicleTints": {
+          "battery": {
+           "source": "BatteryTempAvg",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "7643941D-63C1-4E65-B38B-3A4AD4595446",
+                "value": 5
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "CA82FDBF-558A-4782-BE41-5E15920277FC",
+                "value": 25
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "9401F268-145D-4A05-B5D8-03910D799A5E",
+                "value": 45
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "4F907B66-8E2C-479F-83B2-F478BC3B67E6",
+                "value": 55
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "627CB5CA-0103-4C87-95D7-8C761BADAACB",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddCarTemps",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleSlots": [
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "frontLeft",
+           "secondaryDecimals": 0,
+           "secondaryKey": "TempInverter376",
+           "sensorKey": "TempStator376"
+          },
+          {
+           "decimals": 0,
+           "label": "",
+           "position": "rearLeft",
+           "secondaryDecimals": 0,
+           "secondaryKey": "RearTempInverter315",
+           "sensorKey": "RearTempStator315"
+          },
+          {
+           "decimals": 0,
+           "label": "Öl",
+           "position": "frontRight",
+           "secondaryDecimals": 1,
+           "secondaryKey": "FrontOilFlowActual396",
+           "sensorKey": "FrontOilPumpFluidTemp396"
+          },
+          {
+           "decimals": 0,
+           "label": "Öl",
+           "position": "rearRight",
+           "secondaryDecimals": 1,
+           "secondaryKey": "DIR_oilPumpFlowActual",
+           "sensorKey": "DIR_oilPumpFluidT"
+          }
+         ],
+         "vehicleTints": {
+          "motors": {
+           "source": "@temperature",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "3CDD9821-A7E1-400A-BE97-1EB64551291B",
+                "value": 20
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "26AA8D3C-0B5C-4535-BAEA-332D26CA4833",
+                "value": 60
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "1FCD0AF9-B425-4AAA-AC8A-898DE199D054",
+                "value": 110
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "0AE1F89F-A7A3-4F6D-99CB-9809BA9095B9",
+                "value": 150
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        },
+        {
+         "alertDirection": "above",
+         "background": {
+          "staticColor": {
+           "_0": {
+            "black": {}
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 0,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 1,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "15E92771-9F0D-42E5-BBD5-146BECD9C79B",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddCarStatus",
+         "showLabel": true,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleTints": {
+          "battery": {
+           "source": "BatteryTempAvg",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "CB665A13-CADB-468E-B3C2-6200C6D7D063",
+                "value": 5
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "9E205C37-BEEA-47B2-8C7E-6478C93E1BAA",
+                "value": 25
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "293AECBE-D840-4F7E-99E7-92BC6F72DF3A",
+                "value": 45
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "65B15476-1570-4875-AFD2-28D5F99F25D0",
+                "value": 55
+               }
+              ]
+             }
+            }
+           }
+          },
+          "motors": {
+           "source": "@temperature",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": false,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 1,
+                  "green": 0.55,
+                  "red": 0.2
+                 }
+                },
+                "id": "E243CD7D-79A2-41BA-B794-5B3ECE1C8A36",
+                "value": 20
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "CF795968-0364-4A46-8DCB-B4FC77C38C4F",
+                "value": 60
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "6A325CA9-83E2-4C59-8520-6985358555AE",
+                "value": 110
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "5C2A0B8A-7C2E-43B9-B5D9-9CD888A6A50A",
+                "value": 150
+               }
+              ]
+             }
+            }
+           }
+          },
+          "tires": {
+           "source": "@status",
+           "style": {
+            "dynamic": {
+             "_0": {
+              "affectsText": false,
+              "colorAtMax": {
+               "custom": {
+                "blue": 0.3,
+                "green": 0.7,
+                "red": 0.2
+               }
+              },
+              "colorAtMin": {
+               "custom": {
+                "blue": 0.9,
+                "green": 0.5,
+                "red": 0.2
+               }
+              },
+              "hardStep": true,
+              "maxValue": 1,
+              "minValue": 0,
+              "stopDirection": "above",
+              "stops": [
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.14,
+                  "green": 0.16,
+                  "red": 0.95
+                 }
+                },
+                "id": "74063751-F511-4B7D-A380-B6293D12B507",
+                "value": 0
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.1,
+                  "green": 0.78,
+                  "red": 1
+                 }
+                },
+                "id": "EAC720FE-2282-423B-BBD8-DC978AB137F8",
+                "value": 2.4
+               },
+               {
+                "color": {
+                 "custom": {
+                  "blue": 0.36,
+                  "green": 0.8,
+                  "red": 0.2
+                 }
+                },
+                "id": "C3253C89-32A1-4E21-86E9-DCBDEC0FB60F",
+                "value": 2.7
+               }
+              ]
+             }
+            }
+           }
+          }
+         }
+        }
+       ],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "0A8A5479-289E-44E3-8C19-1B594AF17F1A",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 1,
+       "rowSpan": 3,
+       "sensorKey": "__ddTires",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {
+        "tires": {
+         "style": {
+          "dynamic": {
+           "_0": {
+            "affectsText": false,
+            "colorAtMax": {
+             "custom": {
+              "blue": 0.3,
+              "green": 0.7,
+              "red": 0.2
+             }
+            },
+            "colorAtMin": {
+             "custom": {
+              "blue": 0.9,
+              "green": 0.5,
+              "red": 0.2
+             }
+            },
+            "hardStep": true,
+            "maxValue": 1,
+            "minValue": 0,
+            "stopDirection": "above",
+            "stops": [
+             {
+              "color": {
+               "custom": {
+                "blue": 0.14,
+                "green": 0.16,
+                "red": 0.95
+               }
+              },
+              "id": "9660E3DD-6F3C-47BC-8C4F-C5C9B5571E1F",
+              "value": 0
+             },
+             {
+              "color": {
+               "custom": {
+                "blue": 0.1,
+                "green": 0.78,
+                "red": 1
+               }
+              },
+              "id": "D63FD270-B416-4169-BBC0-F9934830BDF3",
+              "value": 2.4
+             },
+             {
+              "color": {
+               "custom": {
+                "blue": 0.36,
+                "green": 0.8,
+                "red": 0.2
+               }
+              },
+              "id": "E3AF4215-F0B8-4A1B-9478-04DCF04C8DD9",
+              "value": 2.7
+             }
+            ]
+           }
+          }
+         }
+        }
+       }
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 2,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "F9EA9D8E-0717-4412-BCCE-A90BFFF35F47",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0,
+         "green": 0,
+         "red": 0
+        }
+       },
+       "row": 1,
+       "rowSpan": 3,
+       "sensorKey": "DI_vehicleSpeed",
+       "showLabel": false,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "dynamic": {
+         "_0": {
+          "affectsText": false,
+          "colorAtMax": {
+           "custom": {
+            "blue": 0.1,
+            "green": 0.07,
+            "red": 0.74
+           }
+          },
+          "colorAtMin": {
+           "black": {}
+          },
+          "criticalDirection": "above",
+          "criticalThreshold": 160,
+          "hardStep": false,
+          "maxValue": 160,
+          "minValue": 90,
+          "stopDirection": "above",
+          "stops": [
+           {
+            "color": {
+             "black": {}
+            },
+            "id": "B5D07342-FF27-4941-8FA0-0F7448EBB223",
+            "value": 90
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.02,
+              "green": 0.46,
+              "red": 0.86
+             }
+            },
+            "id": "E7CFA00D-BCDA-4CFC-8BE3-C18DE49A8F3E",
+            "value": 135
+           },
+           {
+            "color": {
+             "custom": {
+              "blue": 0.1,
+              "green": 0.07,
+              "red": 0.74
+             }
+            },
+            "id": "470DC86D-505C-4377-8AEA-3D35592CB84A",
+            "value": 160
+           }
+          ]
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 3,
+       "columnSpan": 2,
+       "consumptionUnit": "kwhPer100km",
+       "customLabel": "DU Front",
+       "decimalPlaces": 0,
+       "extraPages": [
+        {
+         "alertDirection": "above",
+         "background": {
+          "dynamic": {
+           "_0": {
+            "affectsText": false,
+            "colorAtMax": {
+             "custom": {
+              "blue": 0.1,
+              "green": 0.07,
+              "red": 0.74
+             }
+            },
+            "colorAtMin": {
+             "black": {}
+            },
+            "criticalDirection": "above",
+            "criticalThreshold": 160,
+            "hardStep": false,
+            "maxValue": 160,
+            "minValue": 90,
+            "stopDirection": "above",
+            "stops": [
+             {
+              "color": {
+               "black": {}
+              },
+              "id": "B5D07342-FF27-4941-8FA0-0F7448EBB223",
+              "value": 90
+             },
+             {
+              "color": {
+               "custom": {
+                "blue": 0.02,
+                "green": 0.46,
+                "red": 0.86
+               }
+              },
+              "id": "E7CFA00D-BCDA-4CFC-8BE3-C18DE49A8F3E",
+              "value": 135
+             },
+             {
+              "color": {
+               "custom": {
+                "blue": 0.1,
+                "green": 0.07,
+                "red": 0.74
+               }
+              },
+              "id": "470DC86D-505C-4377-8AEA-3D35592CB84A",
+              "value": 160
+             }
+            ]
+           }
+          }
+         },
+         "batterySymbol": false,
+         "column": 3,
+         "columnSpan": 2,
+         "consumptionUnit": "kwhPer100km",
+         "decimalPlaces": 0,
+         "extraPages": [],
+         "graphColor": {
+          "custom": {
+           "blue": 1,
+           "green": 0.72,
+           "red": 0.3
+          }
+         },
+         "graphEnabled": false,
+         "graphFadeLeft": 1,
+         "graphFadeRight": 0,
+         "graphFullSession": false,
+         "id": "5B25C73B-FD98-4E9C-B9EB-D91252A17C42",
+         "invertPercent": false,
+         "labelColor": {
+          "custom": {
+           "blue": 0.5,
+           "green": 0.5,
+           "red": 0.5
+          }
+         },
+         "listRows": [
+          {
+           "decimals": 0,
+           "id": "71A118B8-8C5E-4A1A-852E-63F15B6BA072",
+           "sensorKey": "__tripDriveTime"
+          },
+          {
+           "decimals": 1,
+           "id": "D25E1437-82CC-4254-9063-188F5DDBFA9C",
+           "sensorKey": "__tripDistance"
+          },
+          {
+           "decimals": 0,
+           "id": "32488E97-E71E-4AFB-81A0-A2546D2D14DF",
+           "sensorKey": "__tripAvgSpeed"
+          },
+          {
+           "decimals": 2,
+           "id": "681BDF71-F9FE-42D7-B0BA-96F31CC8D15A",
+           "sensorKey": "__tripEnergyNet"
+          },
+          {
+           "decimals": 1,
+           "id": "D33F544B-72BC-49EF-AEC1-207DE849654F",
+           "sensorKey": "__tripConsumption"
+          }
+         ],
+         "row": 1,
+         "rowSpan": 3,
+         "sensorKey": "__ddTripList",
+         "showLabel": false,
+         "speedLimitStyle": "number",
+         "symbolScale": 1,
+         "trackTCFormat": "teslaUI",
+         "valueColor": {
+          "staticColor": {
+           "_0": {
+            "custom": {
+             "blue": 1,
+             "green": 1,
+             "red": 1
+            }
+           }
+          }
+         },
+         "vehicleTints": {}
+        }
+       ],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "07756BCE-A991-4BA9-96A3-CA0B5C2B5F5F",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 1,
+       "rowSpan": 3,
+       "sensorKey": "__ddGMeter",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "validMax": 214,
+       "validMin": -20,
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 0,
+       "columnSpan": 2,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": true,
+       "graphFadeLeft": 0.4990740716457367,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "440A97BB-4205-4EFE-8DEB-8AA13C61D53F",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 4,
+       "rowSpan": 1,
+       "sensorKey": "__ddInstantPower",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 2,
+       "columnSpan": 1,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 1,
+         "green": 0.72,
+         "red": 0.3
+        }
+       },
+       "graphEnabled": false,
+       "graphFadeLeft": 1,
+       "graphFadeRight": 0,
+       "graphFullSession": false,
+       "id": "DC7E24EE-FA41-4CA4-861A-482FF7600D59",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 4,
+       "rowSpan": 1,
+       "sensorKey": "__ddRange",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      },
+      {
+       "alertDirection": "above",
+       "background": {
+        "staticColor": {
+         "_0": {
+          "black": {}
+         }
+        }
+       },
+       "batterySymbol": false,
+       "column": 3,
+       "columnSpan": 2,
+       "consumptionUnit": "kwhPer100km",
+       "decimalPlaces": 0,
+       "extraPages": [],
+       "graphColor": {
+        "custom": {
+         "blue": 0.3492279052734375,
+         "green": 0.7796173095703125,
+         "red": 0.1961517333984375
+        }
+       },
+       "graphEnabled": true,
+       "graphFadeLeft": 0,
+       "graphFadeRight": 0.4981481432914734,
+       "graphFullSession": false,
+       "id": "4B4AD13D-35AD-460C-BA61-54FFD5A2D836",
+       "invertPercent": false,
+       "labelColor": {
+        "custom": {
+         "blue": 0.5,
+         "green": 0.5,
+         "red": 0.5
+        }
+       },
+       "row": 4,
+       "rowSpan": 1,
+       "sensorKey": "__ddRegenShare",
+       "showLabel": true,
+       "speedLimitStyle": "number",
+       "symbolScale": 1,
+       "trackTCFormat": "teslaUI",
+       "valueColor": {
+        "staticColor": {
+         "_0": {
+          "custom": {
+           "blue": 1,
+           "green": 1,
+           "red": 1
+          }
+         }
+        }
+       },
+       "vehicleTints": {}
+      }
+     ],
+     "columns": 5,
+     "rows": 5
+    },
+    "name": "Daily",
+    "statusBarConfig": {
+     "allowPortrait": false,
+     "colorTheme": {
+      "colorful": {}
+     },
+     "gridColor": {
+      "custom": {
+       "blue": 0.9215545654296875,
+       "green": 0.9215545654296875,
+       "red": 0.9215545654296875
+      }
+     },
+     "gridLineWidth": 1,
+     "pageControl": "off",
+     "showClock": false,
+     "showConnectionStatus": true,
+     "showGrid": true,
+     "showPageDots": true,
+     "showPresetName": false
+    }
+   },
+   "revision": "14b736ee137f"
+  }
+ ]
 }
