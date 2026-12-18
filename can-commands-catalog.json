@@ -1,0 +1,182 @@
+{
+  "version": "1.0",
+  "generatedFrom": "TrackBuddy-CANRaw-Aufnahmen 17.12. (Ground Truth) + opendbc-Formeln",
+  "commands": [
+    {
+      "id": "trackmode-on-default",
+      "name": "Track Mode AN (Standard)",
+      "description": "Balance 80, Stabilität 10 – Standardeinstellungen aus der Aufnahme vom 17.12.",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-off",
+      "name": "Track Mode AUS",
+      "description": "Track Mode deaktivieren.",
+      "bus": 1,
+      "frameHex": "02500A0500000077",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-0",
+      "name": "BALANCE 0 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01000A0500000026",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-50",
+      "name": "BALANCE 50 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01320A0500000058",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-80",
+      "name": "BALANCE 80 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-90",
+      "name": "BALANCE 90 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "015A0A0500000080",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-100",
+      "name": "BALANCE 100 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01640A050000008A",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-110",
+      "name": "BALANCE 110 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "016E0A0500000094",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-120",
+      "name": "BALANCE 120 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01780A050000009E",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-balance-180",
+      "name": "BALANCE 180 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01B40A05000000DA",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-stability-0",
+      "name": "STABILITÄT 0 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "015000050000006C",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-stability-10",
+      "name": "STABILITÄT 10 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-stability-70",
+      "name": "STABILITÄT 70 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01504605000000B2",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-stability-100",
+      "name": "STABILITÄT 100 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01506405000000D0",
+      "repeat": 50
+    },
+    {
+      "id": "trackmode-stability-200",
+      "name": "STABILITÄT 200 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "0150C80500000034",
+      "repeat": 50
+    },
+    {
+      "id": "glovebox-open",
+      "name": "Handschuhfach öffnen",
+      "description": "Ground Truth: Display-Befehl aus der Aufnahme vom 17.12. 23:25.",
+      "bus": 0,
+      "frameHex": "818004300000A880",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-20",
+      "name": "REKU 100 % (roh 20)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F1408FF0100D1",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-15",
+      "name": "REKU 75 % (roh 15)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0F08FF0100CC",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-10",
+      "name": "REKU 50 % (roh 10)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0A08FF0100C7",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-5",
+      "name": "REKU 25 % (roh 5)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0508FF0100C2",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-3",
+      "name": "REKU 15 % (roh 3)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0308FF0100C0",
+      "repeat": 50
+    },
+    {
+      "id": "regen-trackmode-0",
+      "name": "REKU 0 % (roh 0)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0008FF0100BD",
+      "repeat": 50
+    }
+  ]
+}
