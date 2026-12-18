@@ -3,193 +3,254 @@
   "generatedFrom": "TrackBuddy-CANRaw-Aufnahmen 17.12. (Ground Truth) + opendbc-Formeln",
   "commands": [
     {
-      "id": "trackmode-on-default",
-      "name": "Track Mode AN (Standard)",
-      "description": "Balance 80, Stabilität 10 – Standardeinstellungen aus der Aufnahme vom 17.12.",
+      "id": "accel-chill",
+      "name": "Chill-Modus",
+      "description": "Sanftes Ansprechverhalten, sparsamste Leistung.",
       "bus": 1,
-      "frameHex": "01500A0500000076",
+      "frameHex": "1F3F1408FF0111C2",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-off",
-      "name": "Track Mode AUS",
-      "description": "Track Mode deaktivieren.",
+      "id": "accel-performance",
+      "name": "Performance-Modus (Insane/Plaid)",
+      "description": "Maximale Leistung und direkteste Antwort.",
       "bus": 1,
-      "frameHex": "02500A0500000077",
+      "frameHex": "5F3F1408FF011102",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-0",
-      "name": "BALANCE 0 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "regen-0",
+      "name": "Rekuperation 0 %",
+      "description": "Regenerative Bremsung auf 0 %.",
       "bus": 1,
-      "frameHex": "01000A0500000026",
+      "frameHex": "3F3F0008FF0111CE",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-50",
-      "name": "BALANCE 50 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "regen-100",
+      "name": "Rekuperation 100 %",
+      "description": "Regenerative Bremsung auf 100 %.",
       "bus": 1,
-      "frameHex": "01320A0500000058",
+      "frameHex": "3F3F1408FF0111E2",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-80",
-      "name": "BALANCE 80 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "regen-25",
+      "name": "Rekuperation 25 %",
+      "description": "Regenerative Bremsung auf 25 %.",
       "bus": 1,
-      "frameHex": "01500A0500000076",
+      "frameHex": "3F3F0508FF0111D3",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-90",
-      "name": "BALANCE 90 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "regen-50",
+      "name": "Rekuperation 50 %",
+      "description": "Regenerative Bremsung auf 50 %.",
       "bus": 1,
-      "frameHex": "015A0A0500000080",
+      "frameHex": "3F3F0A08FF0111D8",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-100",
-      "name": "BALANCE 100 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "regen-75",
+      "name": "Rekuperation 75 %",
+      "description": "Regenerative Bremsung auf 75 %.",
       "bus": 1,
-      "frameHex": "01640A050000008A",
+      "frameHex": "3F3F0F08FF0111DD",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-110",
-      "name": "BALANCE 110 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "accel-sport",
+      "name": "Sport/Standard-Modus",
+      "description": "Normales Ansprechverhalten.",
       "bus": 1,
-      "frameHex": "016E0A0500000094",
+      "frameHex": "3F3F1408FF0111E2",
       "repeat": 50,
-      "canID": 787
+      "canID": 820,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-120",
-      "name": "BALANCE 120 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "traction-normal",
+      "name": "Traktion: Normal",
+      "description": "Traktions-Modus auf Normal setzen.",
       "bus": 1,
-      "frameHex": "01780A050000009E",
+      "frameHex": "020C159055001FBC",
       "repeat": 50,
-      "canID": 787
+      "canID": 659,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-balance-180",
-      "name": "BALANCE 180 (roh)",
-      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "id": "traction-off-road-assist",
+      "name": "Traktion: Off-Road Assist",
+      "description": "Traktions-Modus auf Off-Road Assist setzen.",
       "bus": 1,
-      "frameHex": "01B40A05000000DA",
+      "frameHex": "1A0C159055001FD4",
       "repeat": 50,
-      "canID": 787
+      "canID": 659,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-stability-0",
-      "name": "STABILITÄT 0 (roh)",
-      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "id": "traction-slip-start",
+      "name": "Traktion: Slip Start",
+      "description": "Traktions-Modus auf Slip Start setzen.",
       "bus": 1,
-      "frameHex": "015000050000006C",
+      "frameHex": "060C159055001FC0",
       "repeat": 50,
-      "canID": 787
+      "canID": 659,
+      "category": "Antrieb & Traktion"
     },
     {
-      "id": "trackmode-stability-10",
-      "name": "STABILITÄT 10 (roh)",
-      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "id": "fan-up",
+      "name": "Gebläse +1 Stufe",
+      "description": "Lüfterstufe um eins erhöhen.",
       "bus": 1,
-      "frameHex": "01500A0500000076",
+      "frameHex": "08080B0400600002",
       "repeat": 50,
-      "canID": 787
+      "canID": 755,
+      "category": "Klima"
     },
     {
-      "id": "trackmode-stability-70",
-      "name": "STABILITÄT 70 (roh)",
-      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "id": "fan-down",
+      "name": "Gebläse −1 Stufe",
+      "description": "Lüfterstufe um eins verringern.",
       "bus": 1,
-      "frameHex": "01504605000000B2",
+      "frameHex": "08080A0400600002",
       "repeat": 50,
-      "canID": 787
+      "canID": 755,
+      "category": "Klima"
     },
     {
-      "id": "trackmode-stability-100",
-      "name": "STABILITÄT 100 (roh)",
-      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "id": "ac-toggle",
+      "name": "Klimaanlage ein/aus",
+      "description": "Schaltet nur den Kompressor (nicht das Gebläse).",
       "bus": 1,
-      "frameHex": "01506405000000D0",
+      "frameHex": "08084B0400600002",
       "repeat": 50,
-      "canID": 787
+      "canID": 755,
+      "category": "Klima"
     },
     {
-      "id": "trackmode-stability-200",
-      "name": "STABILITÄT 200 (roh)",
-      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
-      "bus": 1,
-      "frameHex": "0150C80500000034",
-      "repeat": 50,
-      "canID": 787
-    },
-    {
-      "id": "glovebox-open",
-      "name": "Handschuhfach öffnen",
-      "description": "Ground Truth: Display-Befehl aus der Aufnahme vom 17.12. 23:25.",
+      "id": "chargeport-close",
+      "name": "Ladeklappe schließen",
+      "description": "Ladeanschluss-Klappe schließen.",
       "bus": 0,
-      "frameHex": "818004300000A880",
+      "frameHex": "0610E807",
       "repeat": 50,
-      "canID": 947
+      "canID": 819,
+      "category": "Laden"
     },
     {
-      "id": "regen-trackmode-20",
-      "name": "REKU 100 % (roh 20)",
-      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
-      "bus": 1,
-      "frameHex": "3F3F1408FF0100D1",
+      "id": "chargeport-open",
+      "name": "Ladeklappe öffnen",
+      "description": "Ladeanschluss-Klappe entriegeln und öffnen.",
+      "bus": 0,
+      "frameHex": "0510E807",
       "repeat": 50,
-      "canID": 820
+      "canID": 819,
+      "category": "Laden"
     },
     {
-      "id": "regen-trackmode-15",
-      "name": "REKU 75 % (roh 15)",
-      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
-      "bus": 1,
-      "frameHex": "3F3F0F08FF0100CC",
+      "id": "dynamic-brake-lights-on",
+      "name": "Dynamic Brake Lights an",
+      "description": "Bremslichter blinken ohne Bremspedal.",
+      "bus": 0,
+      "frameHex": "0308800059391420",
       "repeat": 50,
-      "canID": 820
+      "canID": 1016,
+      "category": "Licht & Signale"
     },
     {
-      "id": "regen-trackmode-10",
-      "name": "REKU 50 % (roh 10)",
-      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
-      "bus": 1,
-      "frameHex": "3F3F0A08FF0100C7",
+      "id": "dynamic-brake-lights-off",
+      "name": "Dynamic Brake Lights aus",
+      "description": "Bremslichter normal.",
+      "bus": 0,
+      "frameHex": "0308000059391420",
       "repeat": 50,
-      "canID": 820
+      "canID": 1016,
+      "category": "Licht & Signale"
     },
     {
-      "id": "regen-trackmode-5",
-      "name": "REKU 25 % (roh 5)",
-      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "id": "high-beam-flash",
+      "name": "High Beam Flash (Lichthupe)",
+      "description": "Kurz aufblitzen des Fernlichts.",
       "bus": 1,
-      "frameHex": "3F3F0508FF0100C2",
+      "frameHex": "3A160000",
       "repeat": 50,
-      "canID": 820
+      "canID": 585,
+      "category": "Licht & Signale"
     },
     {
-      "id": "regen-trackmode-3",
-      "name": "REKU 15 % (roh 3)",
-      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "id": "high-beam-strobe-2x",
+      "name": "High Beam Strobe (2×)",
+      "description": "Fernlicht zweimal schnell aufblitzen.",
       "bus": 1,
-      "frameHex": "3F3F0308FF0100C0",
+      "frameHex": "3A160000",
       "repeat": 50,
-      "canID": 820
+      "canID": 585,
+      "category": "Licht & Signale"
+    },
+    {
+      "id": "thank-you-1x",
+      "name": "Thank You! (1×)",
+      "description": "Einmaliges Aufblitzen der Warnblinkanlage.",
+      "bus": 0,
+      "frameHex": "1500AA30820C1400",
+      "repeat": 50,
+      "canID": 1013,
+      "category": "Licht & Signale"
+    },
+    {
+      "id": "thank-you-2x",
+      "name": "Thank You! (2×)",
+      "description": "Zweimaliges Aufblitzen der Warnblinkanlage.",
+      "bus": 0,
+      "frameHex": "1500AA30820C1400",
+      "repeat": 50,
+      "canID": 1013,
+      "category": "Licht & Signale"
+    },
+    {
+      "id": "thank-you-3x",
+      "name": "Thank You! (3×)",
+      "description": "Dreimaliges Aufblitzen der Warnblinkanlage.",
+      "bus": 0,
+      "frameHex": "1500AA30820C1400",
+      "repeat": 50,
+      "canID": 1013,
+      "category": "Licht & Signale"
+    },
+    {
+      "id": "hazard-on",
+      "name": "Warnblinker an",
+      "description": "Warnblinken aktivieren.",
+      "bus": 0,
+      "frameHex": "1A00AA38820C2800",
+      "repeat": 50,
+      "canID": 1013,
+      "category": "Licht & Signale"
+    },
+    {
+      "id": "hazard-off",
+      "name": "Warnblinker aus",
+      "description": "Warnblinken deaktivieren.",
+      "bus": 0,
+      "frameHex": "1500AA30820C1400",
+      "repeat": 50,
+      "canID": 1013,
+      "category": "Licht & Signale"
     },
     {
       "id": "regen-trackmode-0",
@@ -198,7 +259,218 @@
       "bus": 1,
       "frameHex": "3F3F0008FF0100BD",
       "repeat": 50,
-      "canID": 820
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "regen-trackmode-20",
+      "name": "REKU 100 % (roh 20)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F1408FF0100D1",
+      "repeat": 50,
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "regen-trackmode-3",
+      "name": "REKU 15 % (roh 3)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0308FF0100C0",
+      "repeat": 50,
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "regen-trackmode-5",
+      "name": "REKU 25 % (roh 5)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0508FF0100C2",
+      "repeat": 50,
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "regen-trackmode-10",
+      "name": "REKU 50 % (roh 10)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0A08FF0100C7",
+      "repeat": 50,
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "regen-trackmode-15",
+      "name": "REKU 75 % (roh 15)",
+      "description": "Rekuperationsstufe im Track Mode (0x334). Echter Frame aus der Aufnahme, Byte2 + Prüfsumme korrekt.",
+      "bus": 1,
+      "frameHex": "3F3F0F08FF0100CC",
+      "repeat": 50,
+      "canID": 820,
+      "category": "Sonstige"
+    },
+    {
+      "id": "trackmode-balance-0",
+      "name": "BALANCE 0 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01000A0500000026",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-100",
+      "name": "BALANCE 100 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01640A050000008A",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-110",
+      "name": "BALANCE 110 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "016E0A0500000094",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-120",
+      "name": "BALANCE 120 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01780A050000009E",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-180",
+      "name": "BALANCE 180 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01B40A05000000DA",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-50",
+      "name": "BALANCE 50 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01320A0500000058",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-80",
+      "name": "BALANCE 80 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-balance-90",
+      "name": "BALANCE 90 (roh)",
+      "description": "Track Mode AN mit diesem Balance-Wert (Leistungsverteilung vorn/hinten).",
+      "bus": 1,
+      "frameHex": "015A0A0500000080",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-stability-0",
+      "name": "STABILITÄT 0 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "015000050000006C",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-stability-10",
+      "name": "STABILITÄT 10 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-stability-100",
+      "name": "STABILITÄT 100 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01506405000000D0",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-stability-200",
+      "name": "STABILITÄT 200 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "0150C80500000034",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-stability-70",
+      "name": "STABILITÄT 70 (roh)",
+      "description": "Track Mode AN mit diesem Stabilitäts-Wert.",
+      "bus": 1,
+      "frameHex": "01504605000000B2",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-on-default",
+      "name": "Track Mode AN (Standard)",
+      "description": "Balance 80, Stabilität 10 – Standardeinstellungen aus der Aufnahme vom 17.12.",
+      "bus": 1,
+      "frameHex": "01500A0500000076",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "trackmode-off",
+      "name": "Track Mode AUS",
+      "description": "Track Mode deaktivieren.",
+      "bus": 1,
+      "frameHex": "02500A0500000077",
+      "repeat": 50,
+      "canID": 787,
+      "category": "Track Mode"
+    },
+    {
+      "id": "glovebox-open",
+      "name": "Handschuhfach öffnen",
+      "description": "Ground Truth: Display-Befehl aus der Aufnahme vom 17.12. 23:25.",
+      "bus": 0,
+      "frameHex": "818004300000A880",
+      "repeat": 50,
+      "canID": 947,
+      "category": "Zubehör"
     }
   ]
 }
